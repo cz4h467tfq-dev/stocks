@@ -1229,6 +1229,324 @@
     "accepted": true,
     "decision": "Both stay Hold; risk raised to 58 and 55."
    }
-  ]
+  ],
+  "agents": [
+   {
+    "name": "AI chips & software analyst",
+    "role": "Sector analyst",
+    "covers": [
+     "NVDA",
+     "AVGO",
+     "AMD",
+     "MSFT",
+     "AAPL"
+    ],
+    "actions": 19,
+    "secs": 80,
+    "summary": "The OpenAI revenue report and Nvidia's late filing drove an ~8% chip selloff. Keep chips on Watch/Avoid until Dec 9.",
+    "findings": [
+     "Nvidia filed a late-filing notice (first since 2006): material weaknesses tied to a board probe of its CEO. 10-Q due Dec 9.",
+     "The Attorney General said Sunday he has seen no evidence Nvidia or Huang committed crimes.",
+     "Broadcom reports Dec 9; Mizuho and BofA cut targets beforehand, Morgan Stanley calls it a top pick.",
+     "Microsoft had its worst week since March 2020 (−3.7% Friday).",
+     "Apple held up as a safe haven (−0.3%)."
+    ],
+    "proposals": [
+     {
+      "t": "NVDA",
+      "verdict": "Watch",
+      "risk": 90,
+      "pot": 75
+     },
+     {
+      "t": "AVGO",
+      "verdict": "Watch",
+      "risk": 75,
+      "pot": 70
+     },
+     {
+      "t": "AMD",
+      "verdict": "Avoid",
+      "risk": 85,
+      "pot": 55
+     },
+     {
+      "t": "MSFT",
+      "verdict": "Accumulate",
+      "risk": 50,
+      "pot": 60
+     },
+     {
+      "t": "AAPL",
+      "verdict": "Hold",
+      "risk": 40,
+      "pot": 40
+     }
+    ],
+    "sources": [
+     "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+     "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+     "https://www.investing.com/news/analyst-ratings/mizuho-cuts-broadcom-stock-price-target-to-475-ahead-of-earnings-93CH-5059621",
+     "https://www.benzinga.com/trading-ideas/movers/26/12/63878024/amd-stock-sinks-as-openai-misses-q4-targets",
+     "https://247wallst.com/investing/2026/12/05/microsoft-stock-just-had-its-worst-week-since-march-2020/",
+     "https://www.investing.com/equities/apple-computer-inc"
+    ]
+   },
+   {
+    "name": "Internet & high-growth analyst",
+    "role": "Sector analyst",
+    "covers": [
+     "GOOGL",
+     "AMZN",
+     "META",
+     "TSLA",
+     "PLTR"
+    ],
+    "actions": 15,
+    "secs": 62,
+    "summary": "Alphabet is the best value near its 52-week low. Amazon and Meta are borrowing to fund AI. Tesla and Palantir are too speculative.",
+    "findings": [
+     "Waymo is reportedly in talks at a ~$140B valuation.",
+     "Amazon sold a $13B convertible bond to fund AI building.",
+     "Scotiabank upgraded Meta to Outperform ($750); Barclays kept $880.",
+     "Tesla's board says there is no SpaceX merger deal yet; SpaceX lock-up ends Dec 8.",
+     "Palantir won a ~$300M Poland defense deal; an insider sold 115k shares."
+    ],
+    "proposals": [
+     {
+      "t": "GOOGL",
+      "verdict": "Accumulate",
+      "risk": 50,
+      "pot": 66
+     },
+     {
+      "t": "AMZN",
+      "verdict": "Hold",
+      "risk": 50,
+      "pot": 58
+     },
+     {
+      "t": "META",
+      "verdict": "Hold",
+      "risk": 55,
+      "pot": 56
+     },
+     {
+      "t": "TSLA",
+      "verdict": "Avoid",
+      "risk": 90,
+      "pot": 50
+     },
+     {
+      "t": "PLTR",
+      "verdict": "Avoid",
+      "risk": 90,
+      "pot": 52
+     }
+    ],
+    "sources": [
+     "https://finviz.com/stock?t=GOOGL",
+     "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+     "https://www.investing.com/news/analyst-ratings/meta-platforms-stock-price-target-held-at-880-by-barclays-on-ai-revenue-outlook-93CH-5066727",
+     "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+     "https://stockanalysis.com/stocks/pltr/",
+     "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+    ]
+   },
+   {
+    "name": "Healthcare & staples analyst",
+    "role": "Sector analyst",
+    "covers": [
+     "LLY",
+     "VRTX",
+     "ABBV",
+     "UNH",
+     "COST"
+    ],
+    "actions": 20,
+    "secs": 72,
+    "summary": "Healthcare is the strongest sector right now. It fixed four stale prices and confirmed Costco reports Dec 10.",
+    "findings": [
+     "Lilly launched its weight-loss pill in China and closed +2.4% at $1,424.07.",
+     "FDA extended Vertex's kidney-drug review by up to 3 months.",
+     "AbbVie's lymphoma drug filing is delayed (FDA wants more review, not a rejection).",
+     "Raymond James upgraded UnitedHealth to Strong Buy ($450).",
+     "Costco: November sales +11.9%, $30 special dividend, earnings Dec 10."
+    ],
+    "proposals": [
+     {
+      "t": "LLY",
+      "verdict": "Buy",
+      "risk": 40,
+      "pot": 72
+     },
+     {
+      "t": "VRTX",
+      "verdict": "Buy",
+      "risk": 35,
+      "pot": 62
+     },
+     {
+      "t": "ABBV",
+      "verdict": "Buy",
+      "risk": 30,
+      "pot": 52
+     },
+     {
+      "t": "UNH",
+      "verdict": "Accumulate",
+      "risk": 58,
+      "pot": 66
+     },
+     {
+      "t": "COST",
+      "verdict": "Hold",
+      "risk": 32,
+      "pot": 38
+     }
+    ],
+    "sources": [
+     "https://finance.yahoo.com/quote/LLY/",
+     "https://seekingalpha.com/news/4679591-eli-lilly-launches-weight-loss-pill-china",
+     "https://www.investing.com/equities/vertex-pharm",
+     "https://www.tipranks.com/news/company-announcements/genmab-abbvie-announce-expected-u-s-epcoritamab-submission-delay",
+     "https://www.ad-hoc-news.de/boerse/news/corporate-news/unitedhealth-group-stock-upgraded-to-strong-buy-by-raymond-james/70636514",
+     "https://www.cnbc.com/quotes/COST"
+    ]
+   },
+   {
+    "name": "Industrials, energy & utilities analyst",
+    "role": "Sector analyst",
+    "covers": [
+     "ETN",
+     "PH",
+     "GEV",
+     "GE",
+     "XOM",
+     "CVX",
+     "NEE"
+    ],
+    "actions": 18,
+    "secs": 77,
+    "summary": "Grid stocks fell with AI. It downgraded GE Vernova to Watch after two analyst downgrades in one week.",
+    "findings": [
+     "Rothschild cut GE Vernova to Neutral (target $590), citing too many gas turbines; Erste cut it to Hold.",
+     "BMO cut Eaton's target to $460; the stock fell 3.7%.",
+     "Parker Hannifin closed at $951.10 after a record quarter.",
+     "Hormuz shipping disruptions lifted oil earlier in the week; Brent ended ~$91.6.",
+     "NextEra's $67B Dominion deal is under Virginia review."
+    ],
+    "proposals": [
+     {
+      "t": "ETN",
+      "verdict": "Buy",
+      "risk": 52,
+      "pot": 72
+     },
+     {
+      "t": "PH",
+      "verdict": "Buy",
+      "risk": 40,
+      "pot": 64
+     },
+     {
+      "t": "GEV",
+      "verdict": "Watch",
+      "risk": 78,
+      "pot": 70
+     },
+     {
+      "t": "GE",
+      "verdict": "Accumulate",
+      "risk": 45,
+      "pot": 58
+     },
+     {
+      "t": "XOM",
+      "verdict": "Hold",
+      "risk": 50,
+      "pot": 34
+     },
+     {
+      "t": "CVX",
+      "verdict": "Trim",
+      "risk": 50,
+      "pot": 30
+     },
+     {
+      "t": "NEE",
+      "verdict": "Accumulate",
+      "risk": 40,
+      "pot": 56
+     }
+    ],
+    "sources": [
+     "https://www.investing.com/news/analyst-ratings/ge-vernova-stock-rating-cut-to-neutral-by-rothschild-redburn-on-supply-concerns-93CH-5066500",
+     "https://www.marketbeat.com/instant-alerts/price-eaton-nyse-etn-shares-down-37-after-analyst-downgrade-2026-12-04/",
+     "https://www.morningstar.com/stocks/xnys/ph/quote",
+     "https://stockanalysis.com/stocks/ge/",
+     "https://finance.yahoo.com/quote/CVX/history/",
+     "https://wisevoter.com/world/us/va/2026/12/04/dominion-nextera-merger-virginia-data-center-demand"
+    ]
+   },
+   {
+    "name": "Macro strategist & risk manager",
+    "role": "Macro & risk",
+    "covers": [
+     "S&P 500",
+     "Nasdaq",
+     "Dow",
+     "VIX",
+     "10-yr",
+     "Fed",
+     "Brent"
+    ],
+    "actions": 20,
+    "secs": 99,
+    "summary": "The Fed is hiking into weak jobs while the AI trade is on trial. Odds for the next 3 months: 20% bull, 45% base, 35% bear. Favor defensives.",
+    "findings": [
+     "~95% odds of a 0.25% Fed hike on Dec 9; one official floated 0.50%.",
+     "November payrolls −6,000; unemployment 4.0%; wage growth the slowest since the pandemic.",
+     "10-year yield ~5.02%, slightly higher than we had.",
+     "Weekend: 5 tankers hit near Hormuz; Iran says its terms are non-negotiable.",
+     "Corrected the S&P's 2026 gain to +6.6% (we had ~8%)."
+    ],
+    "proposals": [],
+    "sources": [
+     "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts",
+     "https://www.frenzycap.com/fedwatch/2026-12-09",
+     "https://kalkine.com/news/general-news/10-year-treasury-yield-holds-above-5-as-fed-hike-and-cpi-loom",
+     "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
+     "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html",
+     "https://morningbrew.com/stories/nasdaq-launches-23-hour-per-day-stock-trading"
+    ]
+   }
+  ],
+  "devil": {
+   "name": "Devil's advocate",
+   "actions": 8,
+   "secs": 72,
+   "challenges": 18,
+   "warnings": [
+    "Hidden OpenAI concentration: about half the Buy/Accumulate list depends on AI spending somewhere (Microsoft, Eaton, GE Vernova, NextEra, Alphabet, Amazon).",
+    "A Fed hike into falling jobs hurts expensive defensives (Costco, Lilly) and NextEra at the same time.",
+    "Seven big events from Dec 7 to Dec 10: spread out any buying until after them.",
+    "The four healthcare picks share the same policy risk: one drug-pricing rule moves them all."
+   ],
+   "blind": [
+    "AI money is getting tighter: Amazon is borrowing, Meta paused buybacks, OpenAI needs outside funding.",
+    "Political backlash against data centers raising power bills.",
+    "If Anthropic and Google keep growing, the OpenAI miss is a shift in market share, not falling demand.",
+    "Few holdings rise if the Fed stays hawkish and AI unwinds, except oil."
+   ],
+   "sources": [
+    "https://www.cmelitegroup.com/trends-and-insights/microsoft-shares-slide-as-openai-revenue-concerns-end-stocks-run-of-resilience-in-ai-selloff/",
+    "https://www.fool.com/investing/2026/12/03/ge-vernova-vs-eaton-which-electrification-stock-has-the-stronger-backlog/",
+    "https://www.tikr.com/blog/nextera-energy-stock-fell-after-its-67-billion-dominion-deal-was-that-a-buying-opportunity",
+    "https://insights.citeline.com/scrip/drug-pricing/lilly-lowers-some-foundayo-prices-as-competition-with-wegovy-pill-heats-up-Z733AQQGSVE5XFO3S4VZHMWKXI/",
+    "https://www.modernhealthcare.com/insurance/mh-unitedhealthcare-medicare-advantage-star-ratings-lawsuit/"
+   ]
+  },
+  "ranAt": "Sun Dec 6, 2026"
  }
 }

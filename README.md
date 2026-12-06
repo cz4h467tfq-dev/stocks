@@ -13,6 +13,7 @@ A stock research console that runs as a Claude artifact on claude.ai. Claude res
 - **Analyze a stock / Whole market / Ask anything:** fresh Claude analyses that use the latest research.
 - **Request coverage:** add or drop stocks; Claude handles requests on the next refresh.
 - **Refresh all data:** starts a Claude research desk that re-researches everything and republishes the page: 5 analyst agents work in parallel (four sectors plus macro and risk), a devil's-advocate agent challenges every call, and Claude, as portfolio manager, makes the final decisions.
+- **Research team:** a card for every agent showing what it covered, its key findings and sources, and the calls it proposed next to the final calls.
 - **Desk review:** the risk manager's top risks and 3-month odds, plus each devil's-advocate challenge and whether it was accepted.
 
 ## Files
