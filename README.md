@@ -12,7 +12,8 @@ A stock research console that runs as a Claude artifact on claude.ai. Claude res
 - **My portfolio:** holdings saved privately to your claude.ai account, with P&L, weights, a risk score, sector mix, alerts and a "Get Claude's review" button.
 - **Analyze a stock / Whole market / Ask anything:** fresh Claude analyses that use the latest research.
 - **Request coverage:** add or drop stocks; Claude handles requests on the next refresh.
-- **Refresh all data:** starts a Claude session that re-researches everything and republishes the page.
+- **Refresh all data:** starts a Claude research desk that re-researches everything and republishes the page: 5 analyst agents work in parallel (four sectors plus macro and risk), a devil's-advocate agent challenges every call, and Claude, as portfolio manager, makes the final decisions.
+- **Desk review:** the risk manager's top risks and 3-month odds, plus each devil's-advocate challenge and whether it was accepted.
 
 ## Files
 
@@ -40,7 +41,7 @@ Claude gives you the artifact link. The app works right away: picks, charts, por
 
 The refresh runs in that Claude Code session, so keep that session (don't archive or delete it). To refresh automatically after each market close, also ask Claude to give the task a weekday schedule, for example `CRON_TZ=America/New_York 13 17 * * 1-5`.
 
-**4. Refresh before trusting the numbers.** The data in this repo is a snapshot from **December 5, 2026** (Friday Dec 4 closes). Press **Refresh all data**, or ask Claude to follow REFRESH_PROMPT.md, to bring it up to date.
+**4. Refresh before trusting the numbers.** The data in this repo is a snapshot from **December 6, 2026** (Friday Dec 4 closes). Press **Refresh all data**, or ask Claude to follow REFRESH_PROMPT.md, to bring it up to date.
 
 ## Easiest option: just share the link
 
